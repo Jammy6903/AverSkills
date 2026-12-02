@@ -1,0 +1,6 @@
+name: AverSkills
+version: '${version}'
+
+main: onl.jami.averSkills.AverSkills
+api-version: '26.3'
+load: POSTWORLD

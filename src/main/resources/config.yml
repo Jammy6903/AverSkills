@@ -1,0 +1,2 @@
+database:
+  mongo-uri: # Mongo db uri with credentials
